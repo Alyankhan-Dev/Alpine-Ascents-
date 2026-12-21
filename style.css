@@ -584,94 +584,6 @@ body {
 
 /* ===== CLIMBING GUIDELINES ===== */
 
-.guidelines {
-    background: #F3F5F7;
-    padding: 75px 8%;
-    color: #26384A;
-}
-
-.guidelines .container {
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-/* Heading */
-
-.guidelines-heading {
-    max-width: 650px;
-    margin: 0 auto 40px;
-    text-align: center;
-}
-
-.guidelines-heading span {
-    color: #B98250;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 1.8px;
-}
-
-.guidelines-heading h2 {
-    font-size: 32px;
-    font-weight: 600;
-    color: #26384A;
-    margin: 12px 0;
-}
-
-.guidelines-heading h2 strong {
-    color: #B98250;
-}
-
-.guidelines-heading p {
-    color: #697786;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-/* Guidelines Grid */
-
-.guidelines-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-/* Cards */
-
-.guideline-card {
-    background: #FFFFFF;
-    padding: 28px;
-    border: 1px solid #E0E5EA;
-    border-radius: 6px;
-    transition: 0.3s ease;
-}
-
-.guideline-card:hover {
-    transform: translateY(-4px);
-    border-color: #B98250;
-}
-
-.guideline-number {
-    display: inline-block;
-    color: #B98250;
-    font-size: 13px;
-    font-weight: 600;
-    margin-bottom: 18px;
-}
-
-.guideline-card h3 {
-    color: #26384A;
-    font-size: 19px;
-    font-weight: 600;
-    margin-bottom: 12px;
-}
-
-.guideline-card p {
-    color: #697786;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-
 
 /* ===== GUIDELINES SECTION ===== */
 
@@ -690,7 +602,8 @@ body {
 
 .guidelines-heading {
     max-width: 720px;
-    margin-bottom: 38px;
+    margin: 0 auto 38px;
+    text-align: center;
 }
 
 .guidelines-heading span {
@@ -725,7 +638,7 @@ body {
     gap: 18px;
 }
 
-/* Individual Cards */
+/* Cards */
 
 .guideline-card {
     background: #FFFFFF;
@@ -764,22 +677,31 @@ body {
 /* Responsibility Note */
 
 .guidelines-note {
-    margin-top: 30px;
-    padding: 22px 25px;
-    background: #E8EDF1;
+    margin-top: 35px;
+    padding: 25px 30px;
+    background: #26384A;
+    border-left: 4px solid #B98250;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
 }
 
 .guidelines-note strong {
-    color: #26384A;
-    font-size: 15px;
+    color: #D5A475;
+    font-size: 17px;
+    font-weight: 600;
+    min-width: 180px;
+    letter-spacing: 0.3px;
 }
 
 .guidelines-note p {
-    color: #697786;
-    font-size: 13px;
-    line-height: 1.7;
-    margin-top: 7px;
-}/* ===== OUR RESPONSIBILITY ===== */
+    color: #E0E6EC;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
 
 .guidelines-note {
     margin-top: 35px;
@@ -1569,18 +1491,6 @@ body {
 }
 
 
-/* :root {
-    --primary: #172B3A;
-    --dark: #101D27;
-    --accent: #C87945;
-    --orange: #D97706;
-    --background: #F5F4EF;
-    --white: #FFFFFF;
-    --secondary: #687780;
-    --light: #E9ECEB;
-    --text: #25333B;
-} */
-
 
 
 /* Responsive sectioc ha ya  */
@@ -1618,5 +1528,491 @@ body {
         justify-content: space-between;
         align-items: center;
         padding-top: 10px;
+    }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Large Tablet & Small Laptop */
+@media (max-width: 1100px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 10px 25px;
+    }
+
+    .logo img {
+        width: 160px;
+        height: 55px;
+    }
+
+    .line-btn {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links,
+    .nav-right {
+        display: none;
+        flex-basis: 100%;
+    }
+
+    .nav-links.show {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding-top: 10px;
+    }
+
+    .nav-links a {
+        padding: 12px 0;
+        font-size: 14px;
+    }
+
+    .nav-right.show {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 0;
+    }
+
+    .about-container {
+        gap: 30px;
+    }
+
+    .expedition-grid,
+    .guardians-grid,
+    .guides-grid,
+    .gallery-grid,
+    .developments-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .progress-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        flex-wrap: wrap;
+    }
+
+    .footer-about {
+        width: 100%;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 480px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 8vw, 58px);
+    }
+
+    .hero h3 {
+        font-size: 21px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .stats-container {
+        gap: 25px;
+    }
+
+    .stat {
+        width: 40%;
+    }
+
+    .about {
+        padding: 65px 6%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-img img {
+        height: 350px;
+    }
+
+    .about-text h2 {
+        font-size: 34px;
+    }
+
+    .expeditions,
+    .records,
+    .guidelines,
+    .guardians,
+    .guides,
+    .gallery,
+    .developments,
+    .departure,
+    .contact {
+        padding: 60px 6%;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .records-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .records-stat {
+        border-right: none;
+        border-bottom: 1px solid #E0E5EA;
+    }
+
+    .records-stat:last-child {
+        border-bottom: none;
+    }
+
+    .history-row {
+        grid-template-columns: 35px 1fr;
+        gap: 10px;
+    }
+
+    .history-row p,
+    .history-row strong {
+        grid-column: 2;
+        text-align: left;
+    }
+
+    .guidelines-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guidelines-note {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .guardians-grid,
+    .guides-grid,
+    .gallery-grid,
+    .developments-grid,
+    .progress-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .departure-box {
+        flex-direction: column;
+    }
+
+    .departure-image,
+    .departure-info {
+        width: 100%;
+    }
+
+    .departure-image img {
+        height: 300px;
+        min-height: auto;
+    }
+
+    .contact-content {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+
+    .footer-links,
+    .footer-contact {
+        width: 45%;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    html {
+        scroll-padding-top: 75px;
+    }
+
+    body {
+        padding-top: 75px;
+    }
+
+    .navbar {
+        padding: 8px 15px;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 135px;
+        height: 50px;
+    }
+
+    .line-btn {
+        font-size: 25px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        padding: 12px 5px;
+    }
+
+    .nav-right.show {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .contact-btn {
+        padding: 11px 16px;
+        font-size: 12px;
+    }
+
+    .visitor {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 40px 6%;
+        background-position: center;
+    }
+
+    .hero small {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .stats {
+        padding: 25px 10px;
+    }
+
+    .stats-container {
+        gap: 22px 10px;
+    }
+
+    .stat {
+        width: 45%;
+    }
+
+    .stat h2 {
+        font-size: 23px;
+    }
+
+    .stat p {
+        font-size: 11px;
+    }
+
+    .about,
+    .expeditions,
+    .records,
+    .guidelines,
+    .guardians,
+    .guides,
+    .gallery,
+    .developments,
+    .departure,
+    .contact {
+        padding: 50px 5%;
+    }
+
+    .about-img img {
+        height: 260px;
+    }
+
+    .about-text h2 {
+        font-size: 29px;
+    }
+
+    .about-text p {
+        font-size: 13px;
+    }
+
+    .section-title,
+    .records-heading h2,
+    .guidelines-heading h2,
+    .guardians-heading h2,
+    .guides-heading h2,
+    .gallery-heading h2,
+    .developments-heading h2,
+    .departure-heading h2 {
+        font-size: 27px;
+    }
+
+    .section-subtitle,
+    .records-heading p,
+    .guidelines-heading p,
+    .guardians-heading p,
+    .guides-heading p,
+    .gallery-heading p,
+    .developments-heading p,
+    .departure-heading p {
+        font-size: 13px;
+    }
+
+    .expedition-grid,
+    .guardians-grid,
+    .guides-grid,
+    .gallery-grid,
+    .developments-grid,
+    .progress-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .expedition-image {
+        height: 210px;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+    .card-content h3 {
+        font-size: 20px;
+    }
+
+    .records-stats {
+        margin-bottom: 30px;
+    }
+
+    .history-row {
+        padding: 15px 8px;
+        grid-template-columns: 25px 1fr;
+    }
+
+    .history-row h4 {
+        font-size: 14px;
+    }
+
+    .history-row p {
+        font-size: 12px;
+    }
+
+    .guideline-card,
+    .guardian-item {
+        padding: 20px;
+    }
+
+    .guidelines-note {
+        padding: 20px;
+    }
+
+    .guidelines-note strong {
+        min-width: auto;
+        font-size: 15px;
+    }
+
+    .guide-card img,
+    .gallery-card img,
+    .development-card img {
+        height: 220px;
+    }
+
+    .departure-image img {
+        height: 230px;
+    }
+
+    .departure-info {
+        padding: 20px;
+    }
+
+    .departure-info h3 {
+        font-size: 21px;
+    }
+
+    .contact-heading h2 {
+        font-size: 26px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .contact-form {
+        padding: 18px;
+    }
+
+    .footer {
+        padding: 40px 6% 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .footer-about,
+    .footer-links,
+    .footer-contact {
+        width: 100%;
+    }
+
+    .footer-about h2 {
+        font-size: 20px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}
+
+
+/* Extra Small Mobile */
+@media (max-width: 360px) {
+
+    .logo img {
+        width: 115px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h3 {
+        font-size: 16px;
+    }
+
+    .stat h2 {
+        font-size: 20px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .nav-right.show {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
