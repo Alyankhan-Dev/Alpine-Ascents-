@@ -1,29 +1,49 @@
-function toggleMenu() {
 
-    document.querySelector(".nav-links")
-        .classList.toggle("show");
+document.addEventListener("DOMContentLoaded", function () {
 
-    document.querySelector(".nav-right")
-        .classList.toggle("show");
-
+    // HAMBURGER MENU
     const menuButton = document.querySelector("#line-btn");
-    menuButton.setAttribute(
-        "aria-expanded",
-        menuButton.getAttribute("aria-expanded") === "true" ? "false" : "true"
-    );
-}
+    const navLinks = document.querySelector(".nav-links");
+    const navRight = document.querySelector(".nav-right");
 
-document.querySelector("#line-btn").addEventListener("click", toggleMenu);
+    if (menuButton && navLinks && navRight) {
 
+        menuButton.addEventListener("click", function () {
 
-let visits = localStorage.getItem("visitorCount");
+            const isOpen = navLinks.classList.contains("show");
 
-if (visits === null) {
-    visits = 1;
-} else {
-    visits = Number(visits) + 1;
-}
+            navLinks.classList.toggle("show", !isOpen);
+            navRight.classList.toggle("show", !isOpen);
 
-localStorage.setItem("visitorCount", visits);
+            menuButton.setAttribute("aria-expanded", String(!isOpen));
+        });
 
-document.getElementById("visitorCount").textContent = visits;
+        // Close menu after clicking a link
+        document.querySelectorAll(".nav-links a, .nav-right a")
+            .forEach(function (link) {
+
+                link.addEventListener("click", function () {
+                    navLinks.classList.remove("show");
+                    navRight.classList.remove("show");
+
+                    menuButton.setAttribute("aria-expanded", "false");
+                });
+
+            });
+    }
+
+    // LOCAL BROWSER VISITOR COUNTER
+    const visitorElement = document.getElementById("visitorCount");
+
+    if (visitorElement) {
+
+        let visits = Number(localStorage.getItem("visitorCount")) || 0;
+
+        visits++;
+
+        localStorage.setItem("visitorCount", visits);
+
+        visitorElement.textContent = visits;
+    }
+
+});

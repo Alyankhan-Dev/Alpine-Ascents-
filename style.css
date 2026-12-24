@@ -8,12 +8,11 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 85px;
 }
-
 body {
     font-family: 'Open Sans', sans-serif;
     background-color: #F6F5F1;
-    padding-top: 65px;
 }
+
 .logo img {
     width: 190px;
     height: 60px;
