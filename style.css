@@ -1374,7 +1374,13 @@ body {
     font-weight: bold;
 }
 
-.form-group input,
+.form-group input{
+     width: 100%;
+    padding: 11px;
+    border: 1px solid #D7E0E7;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+}
 .form-group textarea {
     width: 100%;
     padding: 11px;
@@ -1443,28 +1449,42 @@ body {
 
 /* Footer Links */
 
-.footer-links,
+.footer-links{
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
 .footer-contact {
     display: flex;
     flex-direction: column;
     gap: 11px;
 }
 
-.footer-links h3,
+.footer-links h3{
+     color: #D5A475;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
 .footer-contact h3 {
     color: #D5A475;
     font-size: 16px;
     margin-bottom: 7px;
 }
 
-.footer-links a,
+.footer-links a{
+    color: #D0D9E1;
+    text-decoration: none;
+    font-size: 13px;
+}
 .footer-contact a {
     color: #D0D9E1;
     text-decoration: none;
     font-size: 13px;
 }
 
-.footer-links a:hover,
+.footer-links a:hover{
+    color: #D5A475;
+}
 .footer-contact a:hover {
     color: #D5A475;
 }
@@ -2484,10 +2504,22 @@ body {
         gap: 30px;
     }
 
-    .expedition-grid,
-    .guardians-grid,
-    .guides-grid,
-    .gallery-grid,
+    .expedition-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .guardians-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .guides-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .gallery-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
     .developments-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -2551,14 +2583,38 @@ body {
         font-size: 34px;
     }
 
-    .expeditions,
-    .records,
-    .guidelines,
-    .guardians,
-    .guides,
-    .gallery,
-    .developments,
-    .departure,
+    .expeditions{
+        padding: 60px 6%;
+
+    }
+    .records{
+        padding: 60px 6%;
+
+    }
+    .guidelines{
+        padding: 60px 6%;
+
+    }
+    .guardians{
+        padding: 60px 6%;
+
+    }
+    .guides{
+        padding: 60px 6%;
+
+    }
+    .gallery{
+        padding: 60px 6%;
+
+    }
+    .developments{
+        padding: 60px 6%;
+
+    }
+    .departure{
+        padding: 60px 6%;
+
+    }
     .contact {
         padding: 60px 6%;
     }
@@ -2585,7 +2641,10 @@ body {
         gap: 10px;
     }
 
-    .history-row p,
+    .history-row p{
+         grid-column: 2;
+        text-align: left;
+    }
     .history-row strong {
         grid-column: 2;
         text-align: left;
@@ -2601,10 +2660,22 @@ body {
         gap: 15px;
     }
 
-    .guardians-grid,
-    .guides-grid,
-    .gallery-grid,
-    .developments-grid,
+    .guardians-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .guides-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .gallery-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+    .developments-grid{
+        grid-template-columns: repeat(2, 1fr);
+
+    }
     .progress-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -2613,7 +2684,10 @@ body {
         flex-direction: column;
     }
 
-    .departure-image,
+    .departure-image{
+        width: 100%;
+
+    }
     .departure-info {
         width: 100%;
     }
@@ -2627,7 +2701,10 @@ body {
         flex-direction: column;
     }
 
-    .contact-info,
+    .contact-info{
+        width: 100%;
+
+    }
     .contact-form {
         width: 100%;
     }
@@ -2636,7 +2713,10 @@ body {
         gap: 30px;
     }
 
-    .footer-links,
+    .footer-links{
+        width: 45%;
+
+    }
     .footer-contact {
         width: 45%;
     }
@@ -2735,15 +2815,42 @@ body {
         font-size: 11px;
     }
 
-    .about,
-    .expeditions,
-    .records,
-    .guidelines,
-    .guardians,
-    .guides,
-    .gallery,
-    .developments,
-    .departure,
+    .about{
+        padding: 50px 5%;
+
+    }
+    .expeditions{
+        padding: 50px 5%;
+
+    }
+    .records{
+        padding: 50px 5%;
+
+    }
+    .guidelines{
+        padding: 50px 5%;
+
+    }
+    .guardians{
+        padding: 50px 5%;
+
+    }
+    .guides{
+        padding: 50px 5%;
+
+    }
+    .gallery{
+        padding: 50px 5%;
+
+    }
+    .developments{
+        padding: 50px 5%;
+
+    }
+    .departure{
+        padding: 50px 5%;
+
+    }
     .contact {
         padding: 50px 5%;
     }
@@ -2760,33 +2867,90 @@ body {
         font-size: 13px;
     }
 
-    .section-title,
-    .records-heading h2,
-    .guidelines-heading h2,
-    .guardians-heading h2,
-    .guides-heading h2,
-    .gallery-heading h2,
-    .developments-heading h2,
+    .section-title{
+        padding: 50px 5%;
+
+    }
+    .records-heading h2{
+        padding: 50px 5%;
+
+    }
+    .guidelines-heading h2{
+        padding: 50px 5%;
+
+    }
+    .guardians-heading h2{
+        padding: 50px 5%;
+
+    }
+    .guides-heading h2{
+        padding: 50px 5%;
+
+    }
+    .gallery-heading h2{
+        padding: 50px 5%;
+
+    }
+    .developments-heading h2{
+        padding: 50px 5%;
+
+    }
     .departure-heading h2 {
         font-size: 27px;
     }
 
-    .section-subtitle,
-    .records-heading p,
-    .guidelines-heading p,
-    .guardians-heading p,
-    .guides-heading p,
-    .gallery-heading p,
-    .developments-heading p,
+    .section-subtitle{
+        font-size: 13px;
+
+    }
+    .records-heading p{
+        font-size: 13px;
+
+    }
+    .guidelines-heading p{
+        font-size: 13px;
+
+    }
+    .guardians-heading p{
+        font-size: 13px;
+
+    }
+    .guides-heading p{
+        font-size: 13px;
+
+    }
+    .gallery-heading p{
+        font-size: 13px;
+
+    }
+    .developments-heading p{
+        font-size: 13px;
+
+    }
     .departure-heading p {
         font-size: 13px;
     }
 
-    .expedition-grid,
-    .guardians-grid,
-    .guides-grid,
-    .gallery-grid,
-    .developments-grid,
+    .expedition-grid{
+          grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .guardians-grid{
+          grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .guides-grid{
+          grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .gallery-grid{
+          grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .developments-grid{
+          grid-template-columns: 1fr;
+        gap: 20px;
+    }
     .progress-grid {
         grid-template-columns: 1fr;
         gap: 20px;
@@ -2835,8 +2999,14 @@ body {
         font-size: 15px;
     }
 
-    .guide-card img,
-    .gallery-card img,
+    .guide-card img{
+        height: 220px;
+
+    }
+    .gallery-card img{
+        height: 220px;
+
+    }
     .development-card img {
         height: 220px;
     }
@@ -2875,8 +3045,14 @@ body {
         gap: 28px;
     }
 
-    .footer-about,
-    .footer-links,
+    .footer-about{
+        width: 100%;
+
+    }
+    .footer-links{
+        width: 100%;
+
+    }
     .footer-contact {
         width: 100%;
     }
