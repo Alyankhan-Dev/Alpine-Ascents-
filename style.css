@@ -2094,13 +2094,6 @@ body {
     width: 100%;
     min-height: 500px;
     padding: 85px 20px;
-
-    background-image: url("image/mountain-background.jpg");
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-
     position: relative;
     overflow: hidden;
 }
