@@ -1,0 +1,389 @@
+
+{
+  "website": {
+    "name": "Alpine Ascents",
+    "tagline": "Your Partner in Mountain Adventures",
+    "heroSubtitle": "DISCOVER THE MOUNTAINS",
+    "heroDescription": "Explore the world's most beautiful peaks. Discover extraordinary mountain journeys and unforgettable outdoor experiences.",
+    "heroButton": "Explore Mountains",
+    "aboutTag": "ABOUT ALPINE ASCENTS",
+    "aboutTitle": "Beyond the Limits, Into the Peaks",
+    "aboutDescription": [
+      "Alpine Ascents is dedicated to creating unforgettable mountain adventures. We believe every mountain journey is an opportunity to explore nature, challenge yourself, and discover something extraordinary.",
+      "From breathtaking trekking trails to high-altitude expeditions, we bring together adventure, experience, and careful planning to make every journey memorable."
+    ],
+    "aboutImage": "image/about bg.jpg"
+  },
+
+  "statistics": [
+    {
+      "number": "50M+",
+      "label": "Adventure Enthusiasts"
+    },
+    {
+      "number": "24/7",
+      "label": "Expert Support"
+    },
+    {
+      "number": "99%",
+      "label": "Customer Satisfaction"
+    }
+  ],
+
+  "expeditions": [
+    {
+      "name": "K2 Expedition",
+      "location": "PAKISTAN • KARAKORAM",
+      "description": "Experience the legendary Savage Mountain and explore the magnificent Karakoram range.",
+      "height": "8,611 m",
+      "duration": "14 Days",
+      "image": "image/k2 bg.jpg"
+    },
+    {
+      "name": "Mount Everest",
+      "location": "NEPAL • HIMALAYA",
+      "description": "Discover the world's highest mountain and experience the beauty of the Himalayas.",
+      "height": "8,849 m",
+      "duration": "12 Days",
+      "image": "image/mt. everest.jpg"
+    },
+    {
+      "name": "Nanga Parbat",
+      "location": "PAKISTAN • HIMALAYA",
+      "description": "Explore the spectacular mountain landscapes of Pakistan's famous Himalayan region.",
+      "height": "8,126 m",
+      "duration": "12 Days",
+      "image": "image/Nanga-Parbat.jpeg"
+    }
+  ],
+
+  "records": {
+    "statistics": [
+      {
+        "number": "8,849 m",
+        "label": "Mount Everest Height"
+      },
+      {
+        "number": "14",
+        "label": "Eight-Thousanders"
+      },
+      {
+        "number": "1953",
+        "label": "First Everest Ascent"
+      }
+    ],
+    "peaks": [
+      {
+        "name": "Mount Everest",
+        "location": "Nepal / China",
+        "height": "8,849 m"
+      },
+      {
+        "name": "K2",
+        "location": "Pakistan / China",
+        "height": "8,611 m"
+      },
+      {
+        "name": "Kangchenjunga",
+        "location": "Nepal / India",
+        "height": "8,586 m"
+      },
+      {
+        "name": "Nanga Parbat",
+        "location": "Pakistan",
+        "height": "8,126 m"
+      }
+    ]
+  },
+
+  "guidelines": [
+    {
+      "title": "Safety First",
+      "description": "Prioritize safety, follow qualified guidance and never ignore official warnings or instructions."
+    },
+    {
+      "title": "Proper Preparation",
+      "description": "Understand the requirements of an expedition and seek advice from experienced professionals."
+    },
+    {
+      "title": "Weather Awareness",
+      "description": "Pay attention to weather alerts and respect decisions made by qualified expedition leaders."
+    },
+    {
+      "title": "Respect Nature",
+      "description": "Protect mountain landscapes, avoid littering and respect local communities and wildlife."
+    }
+  ],
+
+  "gallery": [
+    {
+      "title": "K2 Mountain",
+      "location": "Karakoram, Pakistan",
+      "image": "image/K2 Mountain gallery.jpg"
+    },
+    {
+      "title": "Nanga Parbat",
+      "location": "Gilgit-Baltistan, Pakistan",
+      "image": "image/Nanga Parbat gallery.jpg"
+    },
+    {
+      "title": "Mountain Expedition",
+      "location": "Alpine Adventure",
+      "image": "image/Mountain Expedition gallery.jpg"
+    },
+    {
+      "title": "Snowy Peaks",
+      "location": "High Mountain Landscapes",
+      "image": "image/Snowy Peaks gallery.jpg"
+    },
+    {
+      "title": "Base Camp",
+      "location": "Expedition Memories",
+      "image": "image/Base Camp gallery.jpg"
+    },
+    {
+      "title": "Mountain Team",
+      "location": "Adventure and Teamwork",
+      "image": "image/Mountain Team gallery.jpg"
+    }
+  ],
+
+  "types": [
+    {
+      "name": "Alpine Climbing",
+      "description": "Exploring mountain routes in alpine environments with a focus on mountain knowledge and teamwork.",
+      "image": "image/Alpine Climbing.jpg"
+    },
+    {
+      "name": "Rock Climbing",
+      "description": "A climbing activity that involves ascending natural rock formations and climbing walls.",
+      "image": "image/Rock Climbing.jpg"
+    },
+    {
+      "name": "Ice Climbing",
+      "description": "Exploring frozen mountain environments and ice formations with qualified supervision.",
+      "image": "image/Ice Climbing.jpg"
+    },
+    {
+      "name": "Mountain Trekking",
+      "description": "Walking through beautiful mountain trails and discovering natural landscapes.",
+      "image": "image/Mountain Trekking.jpg"
+    }
+  ],
+
+  "techniques": [
+    {
+      "name": "Route Planning",
+      "description": "Understanding mountain routes, maps and official weather information before an expedition."
+    },
+    {
+      "name": "Team Communication",
+      "description": "Maintaining clear communication and teamwork throughout a mountain journey."
+    },
+    {
+      "name": "Mountain Navigation",
+      "description": "Learning how maps, navigation tools and qualified guides support mountain travel."
+    },
+    {
+      "name": "Weather Awareness",
+      "description": "Understanding changing mountain conditions and following professional safety advice."
+    }
+  ],
+
+  "sheltering": [
+    {
+      "name": "Mountain Tents",
+      "description": "Specially designed temporary shelters used during outdoor mountain expeditions.",
+      "image": "image/Mountain Tents.jpg"
+    },
+    {
+      "name": "Base Camps",
+      "description": "Organized camp areas that provide a central place for expedition teams.",
+      "image": "image/Base Camps.jpg"
+    },
+    {
+      "name": "Mountain Huts",
+      "description": "Established mountain shelters that offer a place to rest during approved journeys.",
+      "image": "image/Mountain Huts.jpg"
+    }
+  ],
+
+  "hazards": [
+    {
+      "name": "Extreme Weather",
+      "description": "Mountain weather can change quickly and may affect visibility and travel conditions."
+    },
+    {
+      "name": "Altitude-Related Illness",
+      "description": "High elevations can affect the human body. Recognizing symptoms and seeking professional help is important."
+    },
+    {
+      "name": "Rockfall",
+      "description": "Loose rocks and unstable mountain surfaces can create serious environmental risks."
+    },
+    {
+      "name": "Avalanches",
+      "description": "Snow movement can create dangerous mountain conditions. Follow official warnings and expert guidance."
+    }
+  ],
+
+  "organizations": [
+    {
+      "name": "Alpine Club of Pakistan",
+      "description": "A national organization associated with mountaineering and climbing activities in Pakistan.",
+      "location": "Pakistan"
+    },
+    {
+      "name": "UIAA",
+      "description": "The International Climbing and Mountaineering Federation supports the global climbing community.",
+      "location": "International"
+    },
+    {
+      "name": "The Himalayan Club",
+      "description": "An organization with a long history of supporting Himalayan exploration and mountain knowledge.",
+      "location": "India"
+    }
+  ],
+
+  "videos": [
+    {
+      "title": "K2 Mountain Expedition",
+      "description": "Discover the beauty of the Karakoram mountains.",
+      "youtubeId": "w-Lgf8CJnpI"
+    },
+    {
+      "title": "Mount Everest Expedition",
+      "description": "Explore the world's highest mountain.",
+      "youtubeId": "KM6HWp_ik2c"
+    },
+    {
+      "title": "Mountain Adventures",
+      "description": "Enjoy amazing mountain landscapes.",
+      "youtubeId": "_RZm7E9E-CM"
+    }
+  ],
+
+  "developments": [
+    {
+      "category": "EXPEDITION UPDATE",
+      "title": "Mountain Expedition",
+      "description": "Explore expedition planning and preparations for upcoming mountain journeys.",
+      "image": "image/Mountain Expedition .jpg"
+    },
+    {
+      "category": "MOUNTAIN CONDITIONS",
+      "title": "Weather & Routes",
+      "description": "Follow mountain weather information and important route conditions.",
+      "image": "image/Weather & Routes.jpg"
+    },
+    {
+      "category": "TEAM ACTIVITIES",
+      "title": "Team Preparation",
+      "description": "Discover team activities, preparation and mountaineering developments.",
+      "image": "image/Team Preparation.jpg"
+    }
+  ],
+
+  "successStories": [
+    {
+      "year": "1953",
+      "location": "MOUNT EVEREST",
+      "name": "Edmund Hillary & Tenzing Norgay",
+      "description": "On 29 May 1953, Edmund Hillary and Tenzing Norgay became the first confirmed climbers to reach the summit of Mount Everest.",
+      "image": "image/1953  MOUNT EVEREST.jpg"
+    },
+    {
+      "year": "1975",
+      "location": "MOUNT EVEREST",
+      "name": "Junko Tabei",
+      "description": "Junko Tabei became the first woman to reach the summit of Mount Everest in 1975, making an important mark in mountaineering history.",
+      "image": "image/1975  MOUNT EVEREST.jpg"
+    },
+    {
+      "year": "2019",
+      "location": "MOUNTAINEERING",
+      "name": "Nirmal Purja",
+      "description": "Nirmal Purja led the historic Project Possible expedition, completing ascents of all 14 eight-thousanders in 2019.",
+      "image": "image/2019 • MOUNTAINEERING.jpg"
+    }
+  ],
+
+  "guardians": [
+    {
+      "name": "Mountain Community",
+      "description": "Connecting mountain enthusiasts through shared experiences, teamwork and a passion for exploration."
+    },
+    {
+      "name": "Guidance & Support",
+      "description": "Promoting knowledge sharing and support through experienced climbers and mountain guides."
+    },
+    {
+      "name": "Nature Protection",
+      "description": "Encouraging responsible climbing and protecting mountain environments for future generations."
+    }
+  ],
+
+  "history": {
+    "image": "image/Mountaineering History.jpg",
+    "description": [
+      "Mountaineering is the activity of exploring, climbing and travelling through mountains. In earlier times, people travelled through mountains for exploration, trade and discovery.",
+      "Over time, mountain climbing developed into a popular adventure activity. Explorers and climbers began visiting famous mountain peaks around the world.",
+      "Today, mountaineering includes trekking, rock climbing, ice climbing and high-altitude expeditions."
+    ],
+    "timeline": [
+      {
+        "year": "1786",
+        "title": "First Mont Blanc Ascent",
+        "description": "Jacques Balmat and Michel-Gabriel Paccard reached the summit of Mont Blanc."
+      },
+      {
+        "year": "1953",
+        "title": "Everest Achievement",
+        "description": "Edmund Hillary and Tenzing Norgay reached the summit of Mount Everest."
+      },
+      {
+        "year": "Today",
+        "title": "Modern Mountaineering",
+        "description": "Mountaineering continues to grow through exploration, technology and international climbing communities."
+      }
+    ]
+  },
+
+  "guides": [
+    {
+      "name": "Ali Sadpara",
+      "role": "Expedition Guide",
+      "description": "Supporting expedition planning and mountain journeys.",
+      "image": "image/Expedition Guide 1.jpg"
+    },
+    {
+      "name": "Hassan Sadpara",
+      "role": "Climbing Guide",
+      "description": "Sharing climbing knowledge and supporting mountain explorers.",
+      "image": "image/Climbing Guide 2.jpg"
+    },
+    {
+      "name": "Little Karim",
+      "role": "Mountain Safety Guide",
+      "description": "Promoting mountain awareness and responsible climbing.",
+      "image": "image/Mountain Safety Guide3.jpg"
+    }
+  ],
+
+  "departure": {
+    "label": "RECENT EXPEDITION",
+    "title": "K2 Base Camp Expedition",
+    "description": "Explore the highlights of our latest mountain journey, from beautiful landscapes to the spirit of teamwork and adventure.",
+    "image": "image/last departure.jpg",
+    "destination": "K2 Base Camp, Pakistan",
+    "date": "Date Not Available",
+    "status": "Completed"
+  },
+
+  "footer": {
+    "description": "Explore the world's beautiful mountains with passion, knowledge and respect for nature.",
+    "email": "alyan2607f@aaptechsite.net",
+    "location": "Karachi, Pakistan",
+    "copyright": "© 2026 Alpine Ascents. All Rights Reserved."
+  }
+}
