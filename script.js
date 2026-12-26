@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 3. LOAD JSON DATA
     // =================================
 
-    fetch("data.json")
+    fetch("./Data/data.json")
 
         .then(function (response) {
 
