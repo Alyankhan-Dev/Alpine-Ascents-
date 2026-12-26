@@ -1,0 +1,39 @@
+{
+     "organizations": [
+    {
+      "name": "Alpine Club of Pakistan",
+      "description": "A national organization associated with mountaineering and climbing activities in Pakistan.",
+      "location": "Pakistan"
+    },
+    {
+      "name": "UIAA",
+      "description": "The International Climbing and Mountaineering Federation supports the global climbing community.",
+      "location": "International"
+    },
+    {
+      "name": "The Himalayan Club",
+      "description": "An organization with a long history of supporting Himalayan exploration and mountain knowledge.",
+      "location": "India"
+    }
+  ],
+
+  
+ 
+
+  
+  "guardians": [
+    {
+      "name": "Mountain Community",
+      "description": "Connecting mountain enthusiasts through shared experiences, teamwork and a passion for exploration."
+    },
+    {
+      "name": "Guidance & Support",
+      "description": "Promoting knowledge sharing and support through experienced climbers and mountain guides."
+    },
+    {
+      "name": "Nature Protection",
+      "description": "Encouraging responsible climbing and protecting mountain environments for future generations."
+    }
+  ]
+
+}

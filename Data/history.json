@@ -1,0 +1,27 @@
+{
+    "history": {
+    "image": "image/Mountaineering History.jpg",
+    "description": [
+      "Mountaineering is the activity of exploring, climbing and travelling through mountains. In earlier times, people travelled through mountains for exploration, trade and discovery.",
+      "Over time, mountain climbing developed into a popular adventure activity. Explorers and climbers began visiting famous mountain peaks around the world.",
+      "Today, mountaineering includes trekking, rock climbing, ice climbing and high-altitude expeditions."
+    ],
+    "timeline": [
+      {
+        "year": "1786",
+        "title": "First Mont Blanc Ascent",
+        "description": "Jacques Balmat and Michel-Gabriel Paccard reached the summit of Mont Blanc."
+      },
+      {
+        "year": "1953",
+        "title": "Everest Achievement",
+        "description": "Edmund Hillary and Tenzing Norgay reached the summit of Mount Everest."
+      },
+      {
+        "year": "Today",
+        "title": "Modern Mountaineering",
+        "description": "Mountaineering continues to grow through exploration, technology and international climbing communities."
+      }
+    ]
+  }
+}

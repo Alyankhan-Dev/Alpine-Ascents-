@@ -1,0 +1,38 @@
+{
+    "hazards": [
+    {
+      "name": "Extreme Weather",
+      "description": "Mountain weather can change quickly and may affect visibility and travel conditions."
+    },
+    {
+      "name": "Altitude-Related Illness",
+      "description": "High elevations can affect the human body. Recognizing symptoms and seeking professional help is important."
+    },
+    {
+      "name": "Rockfall",
+      "description": "Loose rocks and unstable mountain surfaces can create serious environmental risks."
+    },
+    {
+      "name": "Avalanches",
+      "description": "Snow movement can create dangerous mountain conditions. Follow official warnings and expert guidance."
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Safety First",
+      "description": "Prioritize safety, follow qualified guidance and never ignore official warnings or instructions."
+    },
+    {
+      "title": "Proper Preparation",
+      "description": "Understand the requirements of an expedition and seek advice from experienced professionals."
+    },
+    {
+      "title": "Weather Awareness",
+      "description": "Pay attention to weather alerts and respect decisions made by qualified expedition leaders."
+    },
+    {
+      "title": "Respect Nature",
+      "description": "Protect mountain landscapes, avoid littering and respect local communities and wildlife."
+    }
+  ]
+}

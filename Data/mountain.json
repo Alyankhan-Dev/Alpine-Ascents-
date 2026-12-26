@@ -1,0 +1,181 @@
+{
+  "website": {
+    "name": "Alpine Ascents",
+    "tagline": "Your Partner in Mountain Adventures",
+    "heroSubtitle": "DISCOVER THE MOUNTAINS",
+    "heroDescription": "Explore the world's most beautiful peaks. Discover extraordinary mountain journeys and unforgettable outdoor experiences.",
+    "heroButton": "Explore Mountains",
+    "aboutTag": "ABOUT ALPINE ASCENTS",
+    "aboutTitle": "Beyond the Limits, Into the Peaks",
+    "aboutDescription": [
+      "Alpine Ascents is dedicated to creating unforgettable mountain adventures. We believe every mountain journey is an opportunity to explore nature, challenge yourself, and discover something extraordinary.",
+      "From breathtaking trekking trails to high-altitude expeditions, we bring together adventure, experience, and careful planning to make every journey memorable."
+    ],
+    "aboutImage": "image/about bg.jpg"
+  },
+
+  "statistics": [
+    {
+      "number": "50M+",
+      "label": "Adventure Enthusiasts"
+    },
+    {
+      "number": "24/7",
+      "label": "Expert Support"
+    },
+    {
+      "number": "99%",
+      "label": "Customer Satisfaction"
+    }
+  ],
+
+  "expeditions": [
+    {
+      "name": "K2 Expedition",
+      "location": "PAKISTAN • KARAKORAM",
+      "description": "Experience the legendary Savage Mountain and explore the magnificent Karakoram range.",
+      "height": "8,611 m",
+      "duration": "14 Days",
+      "image": "image/k2 bg.jpg"
+    },
+    {
+      "name": "Mount Everest",
+      "location": "NEPAL • HIMALAYA",
+      "description": "Discover the world's highest mountain and experience the beauty of the Himalayas.",
+      "height": "8,849 m",
+      "duration": "12 Days",
+      "image": "image/mt. everest.jpg"
+    },
+    {
+      "name": "Nanga Parbat",
+      "location": "PAKISTAN • HIMALAYA",
+      "description": "Explore the spectacular mountain landscapes of Pakistan's famous Himalayan region.",
+      "height": "8,126 m",
+      "duration": "12 Days",
+      "image": "image/Nanga-Parbat.jpeg"
+    }
+  ],
+
+  
+
+  
+
+  "gallery": [
+    {
+      "title": "K2 Mountain",
+      "location": "Karakoram, Pakistan",
+      "image": "image/K2 Mountain gallery.jpg"
+    },
+    {
+      "title": "Nanga Parbat",
+      "location": "Gilgit-Baltistan, Pakistan",
+      "image": "image/Nanga Parbat gallery.jpg"
+    },
+    {
+      "title": "Mountain Expedition",
+      "location": "Alpine Adventure",
+      "image": "image/Mountain Expedition gallery.jpg"
+    },
+    {
+      "title": "Snowy Peaks",
+      "location": "High Mountain Landscapes",
+      "image": "image/Snowy Peaks gallery.jpg"
+    },
+    {
+      "title": "Base Camp",
+      "location": "Expedition Memories",
+      "image": "image/Base Camp gallery.jpg"
+    },
+    {
+      "title": "Mountain Team",
+      "location": "Adventure and Teamwork",
+      "image": "image/Mountain Team gallery.jpg"
+    }
+  ],
+
+  "types": [
+    {
+      "name": "Alpine Climbing",
+      "description": "Exploring mountain routes in alpine environments with a focus on mountain knowledge and teamwork.",
+      "image": "image/Alpine Climbing.jpg"
+    },
+    {
+      "name": "Rock Climbing",
+      "description": "A climbing activity that involves ascending natural rock formations and climbing walls.",
+      "image": "image/Rock Climbing.jpg"
+    },
+    {
+      "name": "Ice Climbing",
+      "description": "Exploring frozen mountain environments and ice formations with qualified supervision.",
+      "image": "image/Ice Climbing.jpg"
+    },
+    {
+      "name": "Mountain Trekking",
+      "description": "Walking through beautiful mountain trails and discovering natural landscapes.",
+      "image": "image/Mountain Trekking.jpg"
+    }
+  ],
+
+  
+
+  "sheltering": [
+    {
+      "name": "Mountain Tents",
+      "description": "Specially designed temporary shelters used during outdoor mountain expeditions.",
+      "image": "image/Mountain Tents.jpg"
+    },
+    {
+      "name": "Base Camps",
+      "description": "Organized camp areas that provide a central place for expedition teams.",
+      "image": "image/Base Camps.jpg"
+    },
+    {
+      "name": "Mountain Huts",
+      "description": "Established mountain shelters that offer a place to rest during approved journeys.",
+      "image": "image/Mountain Huts.jpg"
+    }
+  ],
+
+  
+
+ 
+  
+
+  "guides": [
+    {
+      "name": "Ali Sadpara",
+      "role": "Expedition Guide",
+      "description": "Supporting expedition planning and mountain journeys.",
+      "image": "image/Expedition Guide 1.jpg"
+    },
+    {
+      "name": "Hassan Sadpara",
+      "role": "Climbing Guide",
+      "description": "Sharing climbing knowledge and supporting mountain explorers.",
+      "image": "image/Climbing Guide 2.jpg"
+    },
+    {
+      "name": "Little Karim",
+      "role": "Mountain Safety Guide",
+      "description": "Promoting mountain awareness and responsible climbing.",
+      "image": "image/Mountain Safety Guide3.jpg"
+    }
+  ],
+
+  "departure": {
+    "label": "RECENT EXPEDITION",
+    "title": "K2 Base Camp Expedition",
+    "description": "Explore the highlights of our latest mountain journey, from beautiful landscapes to the spirit of teamwork and adventure.",
+    "image": "image/last departure.jpg",
+    "destination": "K2 Base Camp, Pakistan",
+    "date": "Date Not Available",
+    "status": "Completed"
+  },
+
+  "footer": {
+    "description": "Explore the world's beautiful mountains with passion, knowledge and respect for nature.",
+    "email": "alyan2607f@aaptechsite.net",
+    "location": "Karachi, Pakistan",
+    "copyright": "© 2026 Alpine Ascents. All Rights Reserved."
+  }
+}

@@ -1,0 +1,40 @@
+{
+    "records": {
+    "statistics": [
+      {
+        "number": "8,849 m",
+        "label": "Mount Everest Height"
+      },
+      {
+        "number": "14",
+        "label": "Eight-Thousanders"
+      },
+      {
+        "number": "1953",
+        "label": "First Everest Ascent"
+      }
+    ],
+    "peaks": [
+      {
+        "name": "Mount Everest",
+        "location": "Nepal / China",
+        "height": "8,849 m"
+      },
+      {
+        "name": "K2",
+        "location": "Pakistan / China",
+        "height": "8,611 m"
+      },
+      {
+        "name": "Kangchenjunga",
+        "location": "Nepal / India",
+        "height": "8,586 m"
+      },
+      {
+        "name": "Nanga Parbat",
+        "location": "Pakistan",
+        "height": "8,126 m"
+      }
+    ]
+  }
+}
