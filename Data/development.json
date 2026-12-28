@@ -1,0 +1,41 @@
+{
+     "developments": [
+    {
+      "category": "EXPEDITION UPDATE",
+      "title": "Mountain Expedition",
+      "description": "Explore expedition planning and preparations for upcoming mountain journeys.",
+      "image": "image/Mountain Expedition .jpg"
+    },
+    {
+      "category": "MOUNTAIN CONDITIONS",
+      "title": "Weather & Routes",
+      "description": "Follow mountain weather information and important route conditions.",
+      "image": "image/Weather & Routes.jpg"
+    },
+    {
+      "category": "TEAM ACTIVITIES",
+      "title": "Team Preparation",
+      "description": "Discover team activities, preparation and mountaineering developments.",
+      "image": "image/Team Preparation.jpg"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Route Planning",
+      "description": "Understanding mountain routes, maps and official weather information before an expedition."
+    },
+    {
+      "name": "Team Communication",
+      "description": "Maintaining clear communication and teamwork throughout a mountain journey."
+    },
+    {
+      "name": "Mountain Navigation",
+      "description": "Learning how maps, navigation tools and qualified guides support mountain travel."
+    },
+    {
+      "name": "Weather Awareness",
+      "description": "Understanding changing mountain conditions and following professional safety advice."
+    }
+  ]
+
+}

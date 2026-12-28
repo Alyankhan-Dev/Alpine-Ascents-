@@ -1,0 +1,47 @@
+
+
+
+{
+"successStories": [
+    {
+      "year": "1953",
+      "location": "MOUNT EVEREST",
+      "name": "Edmund Hillary & Tenzing Norgay",
+      "description": "On 29 May 1953, Edmund Hillary and Tenzing Norgay became the first confirmed climbers to reach the summit of Mount Everest.",
+      "image": "image/1953  MOUNT EVEREST.jpg"
+    },
+    {
+      "year": "1975",
+      "location": "MOUNT EVEREST",
+      "name": "Junko Tabei",
+      "description": "Junko Tabei became the first woman to reach the summit of Mount Everest in 1975, making an important mark in mountaineering history.",
+      "image": "image/1975  MOUNT EVEREST.jpg"
+    },
+    {
+      "year": "2019",
+      "location": "MOUNTAINEERING",
+      "name": "Nirmal Purja",
+      "description": "Nirmal Purja led the historic Project Possible expedition, completing ascents of all 14 eight-thousanders in 2019.",
+      "image": "image/2019 • MOUNTAINEERING.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "K2 Mountain Expedition",
+      "description": "Discover the beauty of the Karakoram mountains.",
+      "youtubeId": "w-Lgf8CJnpI"
+    },
+    {
+      "title": "Mount Everest Expedition",
+      "description": "Explore the world's highest mountain.",
+      "youtubeId": "KM6HWp_ik2c"
+    },
+    {
+      "title": "Mountain Adventures",
+      "description": "Enjoy amazing mountain landscapes.",
+      "youtubeId": "_RZm7E9E-CM"
+    }
+  ]
+
+
+}
