@@ -2222,6 +2222,92 @@ body {
     margin: 0;
 }
 
+
+
+/* MOUNTAIN MAP SECTION */
+
+.mountain-map {
+    width: 100%;
+    padding: 80px 5%;
+    background-color: #14232c;
+}
+
+.map-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.map-heading span {
+    color: #D98B45;
+    letter-spacing: 3px;
+}
+
+.map-heading h2 {
+    color: white;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.map-heading p {
+    color: #ccc;
+    font-size: 16px;
+}
+
+.map-container {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    background: #F6F5F1;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.map-info {
+    width: 35%;
+    padding: 45px;
+}
+
+.map-info h3 {
+    font-size: 28px;
+    color: #14232c;
+}
+
+.map-info p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.map-detail {
+    margin-top: 25px;
+}
+
+.map-detail h4 {
+    color: #B98259;
+}
+
+.map-info a {
+    display: inline-block;
+    background: #D98B45;
+    color: white;
+    padding: 14px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.map-frame {
+    width: 65%;
+    min-height: 480px;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    border: none;
+}
+
 /* ==============================
    TABLET RESPONSIVE
 ============================== */
@@ -3085,5 +3171,38 @@ body {
     .nav-right.show {
         flex-direction: column;
         align-items: flex-start;
+    }
+}
+
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .mountain-map {
+        padding: 50px 20px;
+    }
+
+    .map-heading h2 {
+        font-size: 28px;
+    }
+
+    .map-container {
+        flex-direction: column;
+    }
+
+    .map-info,
+    .map-frame {
+        width: 100%;
+    }
+
+    .map-info {
+        padding: 30px;
+    }
+
+    .map-frame,
+    .map-frame iframe {
+        min-height: 350px;
     }
 }
